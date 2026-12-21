@@ -1,0 +1,12 @@
+# Copilot (Quantumult X)
+# Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/github-copilot.yaml
+# Updated: 2026-12-21 07:10 UTC
+# Rules: 7 (skipped: 0)
+
+HOST,copilot-proxy.githubusercontent.com
+HOST,copilot-workspace.githubnext.com
+HOST,production-copilot-host-westus.webpubsub.azure.com
+HOST,copilotprodattachments.blob.core.windows.net
+HOST-SUFFIX,githubcopilot.com
+HOST,copilot-telemetry-service.githubusercontent.com
+HOST,copilot-telemetry.githubusercontent.com

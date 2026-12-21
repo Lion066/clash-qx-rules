@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Fetch MetaCubeX/meta-rules-dat geosite YAML files and convert to Quantumult X .list files."""
+
+from __future__ import annotations
+
+import pathlib
+import sys
+import urllib.request
+from datetime import datetime, timezone
+
+BASE_URL = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite"
+OUT_DIR = pathlib.Path(__file__).resolve().parent.parent / "quantumultx"
+
+# output_name -> MetaCubeX geosite basename (without .yaml)
+RULES: dict[str, str] = {
+    "OpenAI": "openai",
+    "Claude": "anthropic",
+    "Copilot": "github-copilot",
+    "Gemini": "google-gemini",
+    "Perplexity": "perplexity",
+    "PayPal": "paypal",
+    "Notion": "notion",
+    "Spotify": "spotify",
+    "Facebook": "facebook",
+    "Instagram": "instagram",
+    "Threads": "threads",
+    "TikTok": "tiktok",
+    "Apple": "apple",
+    "Amazon": "amazon",
+    "Microsoft": "microsoft",
+    "GlobalMedia": "category-media",
+    "Global": "geolocation-!cn",
+    "ChinaMax": "cn",
+}
+
+
+def fetch_text(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "clash-qx-rules/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8")
+
+
+def convert_payload_to_qx(yaml_text: str) -> tuple[list[str], int]:
+    """Parse minimal MetaCubeX geosite YAML payload list without external dependencies."""
+    in_payload = False
+    qx_lines: list[str] = []
+    skipped = 0
+    seen: set[str] = set()
+
+    for raw in yaml_text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line == "payload:":
+            in_payload = True
+            continue
+        if not in_payload or not line.startswith("-"):
+            continue
+
+        item = line[1:].strip().strip("'\"")
+        if not item:
+            continue
+
+        if item.startswith("+."):
+            out = f"HOST-SUFFIX,{item[2:]}"
+        elif item.startswith("."):
+            out = f"HOST-SUFFIX,{item[1:]}"
+        elif item.startswith("full:"):
+            out = f"HOST,{item[5:]}"
+        elif item.startswith("DOMAIN-SUFFIX,"):
+            out = f"HOST-SUFFIX,{item.split(',', 1)[1]}"
+        elif item.startswith("DOMAIN,"):
+            out = f"HOST,{item.split(',', 1)[1]}"
+        elif item.startswith("DOMAIN-KEYWORD,"):
+            out = f"HOST-KEYWORD,{item.split(',', 1)[1]}"
+        elif "*" in item or item.startswith("regexp:") or item.startswith("KEYWORD,"):
+            skipped += 1
+            continue
+        else:
+            out = f"HOST,{item}"
+
+        if out not in seen:
+            seen.add(out)
+            qx_lines.append(out)
+
+    return qx_lines, skipped
+
+
+def main() -> int:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    updated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    has_error = False
+
+    for out_name, source_name in RULES.items():
+        url = f"{BASE_URL}/{source_name}.yaml"
+        try:
+            raw_yaml = fetch_text(url)
+        except Exception as exc:
+            print(f"[ERROR] {out_name} ({url}): {exc}", file=sys.stderr)
+            has_error = True
+            continue
+
+        rules, skipped = convert_payload_to_qx(raw_yaml)
+        if not rules:
+            print(f"[ERROR] {out_name} produced 0 rules", file=sys.stderr)
+            has_error = True
+            continue
+
+        header = [
+            f"# {out_name} (Quantumult X)",
+            f"# Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/{source_name}.yaml",
+            f"# Updated: {updated_at}",
+            f"# Rules: {len(rules)} (skipped: {skipped})",
+            "",
+        ]
+        target = OUT_DIR / f"{out_name}.list"
+        target.write_text("\n".join(header + rules) + "\n", encoding="utf-8", newline="\n")
+        print(f"[OK] {out_name:12s} <- {source_name:16s} : {len(rules):6d} rules (skipped {skipped})")
+
+    return 1 if has_error else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
