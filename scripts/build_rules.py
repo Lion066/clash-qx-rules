@@ -18,6 +18,7 @@ RULES: dict[str, str] = {
     "Copilot": "github-copilot",
     "Gemini": "google-gemini",
     "Perplexity": "perplexity",
+    "MetaAI": "meta-ai",
     "PayPal": "paypal",
     "Notion": "notion",
     "Spotify": "spotify",

@@ -16,6 +16,7 @@
 | `Copilot.list` | `github-copilot.yaml` |
 | `Gemini.list` | `google-gemini.yaml` |
 | `Perplexity.list` | `perplexity.yaml` |
+| `MetaAI.list` | `meta-ai.yaml` |
 | `PayPal.list` | `paypal.yaml` |
 | `Notion.list` | `notion.yaml` |
 | `Spotify.list` | `spotify.yaml` |
