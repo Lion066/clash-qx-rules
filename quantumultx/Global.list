@@ -1,7 +1,7 @@
 # Global (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/geolocation-!cn.yaml
-# Updated: 2026-12-21 07:10 UTC
-# Rules: 26854 (skipped: 0)
+# Updated: 2026-12-22 06:39 UTC
+# Rules: 26855 (skipped: 0)
 
 HOST,1l-hit.mail.ru
 HOST,1l-hit.vkplay.ru
@@ -331,7 +331,7 @@ HOST-SUFFIX,apple
 HOST-SUFFIX,android
 HOST-SUFFIX,amazon
 HOST-SUFFIX,jhxl.org
-HOST-SUFFIX,onlineapplestore.com
+HOST-SUFFIX,shellcheck.net
 HOST-SUFFIX,12joursdecadeauxdeitunes.com
 HOST-SUFFIX,12vpn.com
 HOST-SUFFIX,12vpn.net
@@ -6396,7 +6396,7 @@ HOST-SUFFIX,cuckoldwifesex.com
 HOST-SUFFIX,cuckoldwifesexxx.com
 HOST-SUFFIX,cuckoldwifetube.com
 HOST-SUFFIX,cuckporn.com
-HOST-SUFFIX,cuckvideos.com
+HOST-SUFFIX,jizzbunker.com
 HOST-SUFFIX,cuckwatchingwife.com
 HOST-SUFFIX,cuckwimp.com
 HOST-SUFFIX,cuebic.biz
@@ -13027,7 +13027,7 @@ HOST-SUFFIX,ip.gs
 HOST-SUFFIX,ip.sb
 HOST-SUFFIX,ip73.com
 HOST-SUFFIX,ipa-iphone.net
-HOST-SUFFIX,jizzbunker.com
+HOST-SUFFIX,ipac.global
 HOST-SUFFIX,xgames.zone
 HOST-SUFFIX,ipad.de
 HOST-SUFFIX,ipad.host
@@ -13592,9 +13592,9 @@ HOST-SUFFIX,jiuse822.com
 HOST-SUFFIX,jiuse823.com
 HOST-SUFFIX,jivara.global
 HOST-SUFFIX,jiyou520.com
-HOST-SUFFIX,ngrok-agent.com
+HOST-SUFFIX,wikidata.org
 HOST-SUFFIX,12diasderegalosdeitunes.pe
-HOST-SUFFIX,ipac.global
+HOST-SUFFIX,cuckvideos.com
 HOST-SUFFIX,jizzhut.com
 HOST-SUFFIX,jizzle.com
 HOST-SUFFIX,jizzonline.com
@@ -16924,7 +16924,7 @@ HOST-SUFFIX,ngfiles.com
 HOST-SUFFIX,nginx.com
 HOST-SUFFIX,nginx.org
 HOST-SUFFIX,nginxconfig.io
-HOST-SUFFIX,wildberries.eu
+HOST-SUFFIX,ngrok-agent.com
 HOST-SUFFIX,ngrok-free.app
 HOST-SUFFIX,ngrok-free.dev
 HOST-SUFFIX,ngrok-free.pizza
@@ -16944,10 +16944,10 @@ HOST-SUFFIX,nhentaihaven.org
 HOST-SUFFIX,nheos.com
 HOST-SUFFIX,11jav.com
 HOST-SUFFIX,nhk.jp
-HOST-SUFFIX,wildberries.es
+HOST-SUFFIX,wildberries.eu
 HOST-SUFFIX,nhkworld.jp
 HOST-SUFFIX,nhncorp.jp
-HOST-SUFFIX,wildberries.by
+HOST-SUFFIX,wildberries.es
 HOST-SUFFIX,nic.gov
 HOST-SUFFIX,nic.ru
 HOST-SUFFIX,niceanimegames.com
@@ -16970,11 +16970,11 @@ HOST-SUFFIX,nicomanga.jp
 HOST-SUFFIX,niconico.com
 HOST-SUFFIX,nicoseiga.jp
 HOST-SUFFIX,nicovideo.jp
-HOST-SUFFIX,wildberries.am
+HOST-SUFFIX,wildberries.by
 HOST-SUFFIX,nightclub.eu
 HOST-SUFFIX,nights.fun
 HOST-SUFFIX,nightswatch.top
-HOST-SUFFIX,wildberr.ru
+HOST-SUFFIX,wildberries.am
 HOST-SUFFIX,nijiclamp.com
 HOST-SUFFIX,nijidoujin.com
 HOST-SUFFIX,nijie.info
@@ -16994,8 +16994,8 @@ HOST-SUFFIX,nike-us.com
 HOST-SUFFIX,nike-usa.com
 HOST-SUFFIX,nike.ci
 HOST-SUFFIX,nike.com
+HOST-SUFFIX,wildberr.ru
 HOST-SUFFIX,wildberiss.ru
-HOST-SUFFIX,wildberdes.ru
 HOST-SUFFIX,nike.gy
 HOST-SUFFIX,nike.hk
 HOST-SUFFIX,nike.host
@@ -17108,7 +17108,7 @@ HOST-SUFFIX,nikesoccercleats.com
 HOST-SUFFIX,nikesportswear.com
 HOST-SUFFIX,nikestares.com
 HOST-SUFFIX,nikestore.com
-HOST-SUFFIX,wildbeeries.ru
+HOST-SUFFIX,wildberdes.ru
 HOST-SUFFIX,nikestyles.com
 HOST-SUFFIX,nikeswim.com
 HOST-SUFFIX,niketaiwan.net
@@ -17129,20 +17129,20 @@ HOST-SUFFIX,nikke-fr.com
 HOST-SUFFIX,nikke-jp.com
 HOST-SUFFIX,nikke-kr.com
 HOST-SUFFIX,nikke-sea.com
+HOST-SUFFIX,wildbeeries.ru
 HOST-SUFFIX,wildbarries.ru
 HOST-SUFFIX,wildbaries.ru
-HOST-SUFFIX,wilberry.ru
 HOST-SUFFIX,nikkei.com
 HOST-SUFFIX,nikkei.jp
 HOST-SUFFIX,nikkei4946.com
-HOST-SUFFIX,wilberris.ru
+HOST-SUFFIX,wilberry.ru
 HOST-SUFFIX,nimg.jp
-HOST-SUFFIX,wilberies.ru
+HOST-SUFFIX,wilberris.ru
 HOST-SUFFIX,ninecommentaries.com
+HOST-SUFFIX,wilberies.ru
 HOST-SUFFIX,wilberes.ru
 HOST-SUFFIX,wiktionary.org
 HOST-SUFFIX,wikiwand.com
-HOST-SUFFIX,wikivoyage.org
 HOST-SUFFIX,nineteentube.com
 HOST-SUFFIX,ninjaproxy.ninja
 HOST-SUFFIX,ninpu.cyou
@@ -17151,13 +17151,13 @@ HOST-SUFFIX,nintendo-europe.com
 HOST-SUFFIX,nintendo.at
 HOST-SUFFIX,nintendo.be
 HOST-SUFFIX,nintendo.ch
+HOST-SUFFIX,wikivoyage.org
 HOST-SUFFIX,wikiversity.org
 HOST-SUFFIX,wikiunblocked.org
 HOST-SUFFIX,wikisource.org
-HOST-SUFFIX,wikisexguide.com
 HOST-SUFFIX,nintendo.com
+HOST-SUFFIX,wikisexguide.com
 HOST-SUFFIX,wikis.tw
-HOST-SUFFIX,wikiquote.org
 HOST-SUFFIX,nintendo.de
 HOST-SUFFIX,nintendo.dk
 HOST-SUFFIX,nintendo.es
@@ -17186,7 +17186,7 @@ HOST-SUFFIX,niosii.com
 HOST-SUFFIX,niosii.net
 HOST-SUFFIX,nipbank.ru
 HOST-SUFFIX,nirsoft.net
-HOST-SUFFIX,wikiporn.tv
+HOST-SUFFIX,wikiquote.org
 HOST-SUFFIX,nist.gov
 HOST-SUFFIX,nitter.cc
 HOST-SUFFIX,nitter.net
@@ -17210,7 +17210,7 @@ HOST-SUFFIX,njactb.org
 HOST-SUFFIX,njav.com
 HOST-SUFFIX,njav.tv
 HOST-SUFFIX,njavtv.com
-HOST-SUFFIX,wikipedia.org
+HOST-SUFFIX,wikiporn.tv
 HOST-SUFFIX,njpw1972.com
 HOST-SUFFIX,nkcbank.ru
 HOST-SUFFIX,nke6.com
@@ -17223,7 +17223,7 @@ HOST-SUFFIX,nmsl.website
 HOST-SUFFIX,nna.jp
 HOST-SUFFIX,nnews.eu
 HOST-SUFFIX,nobel.se
-HOST-SUFFIX,wikipedia.com
+HOST-SUFFIX,wikipedia.org
 HOST-SUFFIX,nodeget.com
 HOST-SUFFIX,nodeimage.com
 HOST-SUFFIX,nodejs.org
@@ -17284,7 +17284,7 @@ HOST-SUFFIX,novostrong.com
 HOST-SUFFIX,now-ashare.com
 HOST-SUFFIX,now-tv.com
 HOST-SUFFIX,now.com
-HOST-SUFFIX,wikinews.org
+HOST-SUFFIX,wikipedia.com
 HOST-SUFFIX,now.sh
 HOST-SUFFIX,nowe.com
 HOST-SUFFIX,nowe.hk
@@ -17293,7 +17293,7 @@ HOST-SUFFIX,nownews.com
 HOST-SUFFIX,noxinfluencer.com
 HOST-SUFFIX,noxygames.com
 HOST-SUFFIX,nozomi.la
-HOST-SUFFIX,wikimediafoundation.org
+HOST-SUFFIX,wikinews.org
 HOST-SUFFIX,npm.community
 HOST-SUFFIX,npmjs.com
 HOST-SUFFIX,npmjs.org
@@ -17314,7 +17314,7 @@ HOST-SUFFIX,nsimg.net
 HOST-SUFFIX,nskbl.ru
 HOST-SUFFIX,nsloon.com
 HOST-SUFFIX,nspk.ru
-HOST-SUFFIX,wikimediacloud.org
+HOST-SUFFIX,wikimediafoundation.org
 HOST-SUFFIX,ntc.party
 HOST-SUFFIX,ntd.com
 HOST-SUFFIX,ntd.tv
@@ -17322,10 +17322,10 @@ HOST-SUFFIX,ntdca.com
 HOST-SUFFIX,ntdimg.com
 HOST-SUFFIX,ntdtv-dc.com
 HOST-SUFFIX,ntdtv.ca
+HOST-SUFFIX,wikimediacloud.org
 HOST-SUFFIX,wikimedia.org
-HOST-SUFFIX,wikimapia.org
 HOST-SUFFIX,ntdtv.com
-HOST-SUFFIX,wikileaks.pl
+HOST-SUFFIX,wikimapia.org
 HOST-SUFFIX,ntdtv.cz
 HOST-SUFFIX,ntdtv.fr
 HOST-SUFFIX,ntdtv.jp
@@ -17338,6 +17338,7 @@ HOST-SUFFIX,ntdvideo.tw
 HOST-SUFFIX,ntdvn.com
 HOST-SUFFIX,nthlink.com
 HOST-SUFFIX,ntl.fyi
+HOST-SUFFIX,wikileaks.pl
 HOST-SUFFIX,wikileaks.org
 HOST-SUFFIX,wikileaks.lu
 HOST-SUFFIX,wikileaks.eu
@@ -17347,7 +17348,6 @@ HOST-SUFFIX,wikileaks.ch
 HOST-SUFFIX,wikihow.com
 HOST-SUFFIX,wikifeet.com
 HOST-SUFFIX,wikidot.com
-HOST-SUFFIX,wikidata.org
 HOST-SUFFIX,wikibooks.org
 HOST-SUFFIX,wikia.org
 HOST-SUFFIX,wikia.com
@@ -17755,7 +17755,7 @@ HOST-SUFFIX,onlime.ru
 HOST-SUFFIX,online-deals.net
 HOST-SUFFIX,online-instagram.com
 HOST-SUFFIX,wholecitiesfoundation.org
-HOST-SUFFIX,jizzboom.com
+HOST-SUFFIX,onlineapplestore.com
 HOST-SUFFIX,onlinefucktube.com
 HOST-SUFFIX,onlinegamer.jp
 HOST-SUFFIX,onlinegeeksquad.com
@@ -20892,7 +20892,7 @@ HOST-SUFFIX,sheflix.com
 HOST-SUFFIX,shegg.com
 HOST-SUFFIX,shegods.com
 HOST-SUFFIX,shelfstuff.com
-HOST-SUFFIX,shellcheck.net
+HOST-SUFFIX,jizzboom.com
 HOST-SUFFIX,shellfire.de
 HOST-SUFFIX,shemale-porn-galls.com
 HOST-SUFFIX,shemalebestlabel.com
@@ -24162,6 +24162,7 @@ HOST-SUFFIX,volvo.com
 HOST-SUFFIX,volvo.ca
 HOST-SUFFIX,volvo-truck.nl
 HOST-SUFFIX,101tubeporn.com
+HOST-SUFFIX,volna.top
 HOST-SUFFIX,vol.moe
 HOST-SUFFIX,vokevr.com
 HOST-SUFFIX,voicettank.org
@@ -24172,7 +24173,6 @@ HOST-SUFFIX,vodafone.de
 HOST-SUFFIX,vodafone.com
 HOST-SUFFIX,vod360.net
 HOST-SUFFIX,vocus.cc
-HOST-SUFFIX,vocaroo.com
 HOST-SUFFIX,visa.cz
 HOST-SUFFIX,visa.de
 HOST-SUFFIX,visa.dk
@@ -24229,16 +24229,16 @@ HOST-SUFFIX,visainfiniteluxuryhotels.ca
 HOST-SUFFIX,visaitalia.com
 HOST-SUFFIX,visakorea.com
 HOST-SUFFIX,visaluxuryhotelcollection.com
+HOST-SUFFIX,vocaroo.com
 HOST-SUFFIX,voazimbabwe.com
-HOST-SUFFIX,voatour.com
 HOST-SUFFIX,visaluxuryhotels.com
-HOST-SUFFIX,voatiengviet.com
+HOST-SUFFIX,voatour.com
 HOST-SUFFIX,visamiddleeast.com
 HOST-SUFFIX,visanet.net
 HOST-SUFFIX,visapcsdirect.com
 HOST-SUFFIX,visaplus.com
 HOST-SUFFIX,visasavingsedge.ca
-HOST-SUFFIX,voatibetanenglish.com
+HOST-SUFFIX,voatiengviet.com
 HOST-SUFFIX,visasignaturehotels.com
 HOST-SUFFIX,visasoutheasteurope.com
 HOST-SUFFIX,visb.org
@@ -24250,10 +24250,10 @@ HOST-SUFFIX,visiontimes.it
 HOST-SUFFIX,visiontimes.net
 HOST-SUFFIX,visiontimesjp.com
 HOST-SUFFIX,visual-arts.jp
-HOST-SUFFIX,voatibetan.com
+HOST-SUFFIX,voatibetanenglish.com
 HOST-SUFFIX,visualstudio-staging.com
 HOST-SUFFIX,visualstudio.co
-HOST-SUFFIX,voathai.com
+HOST-SUFFIX,voatibetan.com
 HOST-SUFFIX,visualstudio.com
 HOST-SUFFIX,visualstudio.eu
 HOST-SUFFIX,visualstudio.net
@@ -24268,7 +24268,7 @@ HOST-SUFFIX,vixen.com
 HOST-SUFFIX,vixengroup.com
 HOST-SUFFIX,vixvids.to
 HOST-SUFFIX,vjav.com
-HOST-SUFFIX,voaswahili.com
+HOST-SUFFIX,voathai.com
 HOST-SUFFIX,vk-analytics.ru
 HOST-SUFFIX,vk-apps.com
 HOST-SUFFIX,vk-apps.ru
@@ -24389,6 +24389,7 @@ HOST-SUFFIX,voanouvel.com
 HOST-SUFFIX,voaportugues.com
 HOST-SUFFIX,voashona.com
 HOST-SUFFIX,voasomali.com
+HOST-SUFFIX,voaswahili.com
 HOST-SUFFIX,money-link.com.tw
 HOST-SUFFIX,sony.co.jp
 HOST-SUFFIX,visualarts.gr.jp
@@ -24398,11 +24399,11 @@ HOST-SUFFIX,visaluxuryhotelcollection.com.mx
 HOST-SUFFIX,visaluxuryhotelcollection.com.br
 HOST-SUFFIX,visa.com.vn
 HOST-SUFFIX,visa.com.vi
-HOST-SUFFIX,visa.com.vc
 HOST-SUFFIX,vodafone.co.uk
-HOST-SUFFIX,visa.com.uy
+HOST-SUFFIX,visa.com.vc
 HOST-SUFFIX,vodafone.com.au
 HOST-SUFFIX,vodafone.com.tr
+HOST-SUFFIX,visa.com.uy
 HOST-SUFFIX,visa.com.ua
 HOST-SUFFIX,visa.com.tw
 HOST-SUFFIX,visa.com.tt
@@ -25050,6 +25051,7 @@ HOST-SUFFIX,ntp.ripe.net
 HOST-SUFFIX,wikia.nocookie.net
 HOST-SUFFIX,adidas.co.kr
 HOST-SUFFIX,ntp.nict.jp
+HOST-SUFFIX,jiyu-kobo.co.jp
 HOST-SUFFIX,ntp.nic.cz
 HOST-SUFFIX,adidas.co.nz
 HOST-SUFFIX,ntp.nat.ms
@@ -25060,8 +25062,8 @@ HOST-SUFFIX,adidas.co.za
 HOST-SUFFIX,adidas.com.ar
 HOST-SUFFIX,adidas.com.au
 HOST-SUFFIX,ntnews.com.au
-HOST-SUFFIX,ntdtv.com.tw
 HOST-SUFFIX,wikiless.funami.tech
+HOST-SUFFIX,ntdtv.com.tw
 HOST-SUFFIX,ntdtv.co.kr
 HOST-SUFFIX,ntdtv.co.il
 HOST-SUFFIX,nstc.org.tw
@@ -25090,10 +25092,9 @@ HOST-SUFFIX,nike.com.hk
 HOST-SUFFIX,nike.com.br
 HOST-SUFFIX,nii.ac.jp
 HOST-SUFFIX,night.livedoor.biz
-HOST-SUFFIX,nic.cz.cc
 HOST-SUFFIX,wildberries.co.il
+HOST-SUFFIX,nic.cz.cc
 HOST-SUFFIX,nhk.or.jp
-HOST-SUFFIX,jiyu-kobo.co.jp
 HOST-SUFFIX,nf.id.au
 HOST-SUFFIX,1-apple.com.tw
 HOST-SUFFIX,nextwork.com.tw
