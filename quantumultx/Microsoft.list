@@ -1,6 +1,6 @@
 # Microsoft (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/microsoft.yaml
-# Updated: 2026-12-23 05:54 UTC
+# Updated: 2026-12-24 05:58 UTC
 # Rules: 758 (skipped: 0)
 
 HOST,aurora-customization-usw2.lithium.com
@@ -11,6 +11,11 @@ HOST,officecdn-microsoft-com.akamaized.net
 HOST,statics-marketingsites-eas-ms-com.akamaized.net
 HOST,statics-marketingsites-eus-ms-com.akamaized.net
 HOST,statics-marketingsites-wcus-ms-com.akamaized.net
+HOST,crl.microsoft.com
+HOST,mscrl.microsoft.com
+HOST,ocsp.microsoft.com
+HOST,oneocsp.microsoft.com
+HOST,www.microsoft.com
 HOST,prodforza.blob.core.windows.net
 HOST,azure.microsoft.com
 HOST,azuremarketplace.microsoft.com
@@ -64,11 +69,6 @@ HOST,vscode-sync.trafficmanager.net
 HOST,vscode.blob.core.windows.net
 HOST,vscode.search.windows.net
 HOST,vsmarketplacebadge.apphb.com
-HOST,crl.microsoft.com
-HOST,mscrl.microsoft.com
-HOST,ocsp.microsoft.com
-HOST,oneocsp.microsoft.com
-HOST,www.microsoft.com
 HOST-SUFFIX,microsoft
 HOST-SUFFIX,hotmail
 HOST-SUFFIX,office
@@ -79,7 +79,7 @@ HOST-SUFFIX,azure
 HOST-SUFFIX,xbox
 HOST-SUFFIX,onedriveupdater
 HOST-SUFFIX,onedrive
-HOST-SUFFIX,microsoftnewsforkids.net
+HOST-SUFFIX,microsoftnewsforkids.com
 HOST-SUFFIX,mshome.net
 HOST-SUFFIX,microsoft.com
 HOST-SUFFIX,microsoft.cz
@@ -231,7 +231,7 @@ HOST-SUFFIX,msftnet.org
 HOST-SUFFIX,msftstatic.com
 HOST-SUFFIX,msgamesresearch.com
 HOST-SUFFIX,msgamestudios.com
-HOST-SUFFIX,msn.com
+HOST-SUFFIX,microsoftnewskids.org
 HOST-SUFFIX,msidentity.com
 HOST-SUFFIX,msocdn.com
 HOST-SUFFIX,msturing.org
@@ -246,7 +246,7 @@ HOST-SUFFIX,office.com
 HOST-SUFFIX,office.net
 HOST-SUFFIX,office365.com
 HOST-SUFFIX,onenote.com
-HOST-SUFFIX,microsoftnewskids.org
+HOST-SUFFIX,microsoftnewskids.net
 HOST-SUFFIX,onestore.ms
 HOST-SUFFIX,opticsforthecloud.net
 HOST-SUFFIX,outingsapp.com
@@ -310,23 +310,24 @@ HOST-SUFFIX,windowsupdate.com
 HOST-SUFFIX,winhec.com
 HOST-SUFFIX,winhec.net
 HOST-SUFFIX,yammer.com
-HOST-SUFFIX,microsoftnews.cc
-HOST-SUFFIX,microsoftnews.com
 HOST-SUFFIX,msocsp.com
+HOST-SUFFIX,microsoftnews.cc
 HOST-SUFFIX,xamarin.com
+HOST-SUFFIX,vscodeedu.com
+HOST-SUFFIX,microsoftnews.com
 HOST-SUFFIX,microsoftnews.net
 HOST-SUFFIX,microsoftnews.org
-HOST-SUFFIX,microsoftnewsforkids.com
 HOST-SUFFIX,microsoft.ch
+HOST-SUFFIX,microsoftnewsforkids.net
 HOST-SUFFIX,microsoftnewsforkids.org
 HOST-SUFFIX,microsoftnewskids.com
-HOST-SUFFIX,microsoftnewskids.net
 HOST-SUFFIX,onenote.net
 HOST-SUFFIX,microsoft.cl
-HOST-SUFFIX,msnkids.com
-HOST-SUFFIX,msnewskids.net
 HOST-SUFFIX,msnewskids.org
 HOST-SUFFIX,msnewskids.com
+HOST-SUFFIX,msnewskids.net
+HOST-SUFFIX,msn.com
+HOST-SUFFIX,msnkids.com
 HOST-SUFFIX,microsoftstart.com
 HOST-SUFFIX,start.com
 HOST-SUFFIX,microsoft.cat
@@ -335,7 +336,6 @@ HOST-SUFFIX,onedrive.com
 HOST-SUFFIX,sharepoint.cn
 HOST-SUFFIX,livefilestore.com
 HOST-SUFFIX,1drv.com
-HOST-SUFFIX,vscodeedu.com
 HOST-SUFFIX,vscodeedu.app
 HOST-SUFFIX,vscode.dev
 HOST-SUFFIX,vscode-webview.net
@@ -344,6 +344,7 @@ HOST-SUFFIX,vscode-cdn.net
 HOST-SUFFIX,vsassets.io
 HOST-SUFFIX,visualstudio.net
 HOST-SUFFIX,visualstudio.eu
+HOST-SUFFIX,visualstudio.com
 HOST-SUFFIX,microsoft.by
 HOST-SUFFIX,gamepass.com
 HOST-SUFFIX,orithegame.com
@@ -473,8 +474,8 @@ HOST-SUFFIX,renovacionoffice.com
 HOST-SUFFIX,sprinklesapp.com
 HOST-SUFFIX,copilot-stg.com
 HOST-SUFFIX,copilot.com
-HOST-SUFFIX,visualstudio.com
 HOST-SUFFIX,visualstudio.co
+HOST-SUFFIX,visualstudio-staging.com
 HOST-SUFFIX,atom.io
 HOST-SUFFIX,dependabot.com
 HOST-SUFFIX,gh.io
@@ -546,10 +547,9 @@ HOST-SUFFIX,timelinestoryteller.com
 HOST-SUFFIX,uwpcommunitytoolkit.com
 HOST-SUFFIX,vfsforgit.com
 HOST-SUFFIX,vfsforgit.org
-HOST-SUFFIX,visualstudio-staging.com
 HOST-SUFFIX,skypedata.akadns.net
-HOST-SUFFIX,visualstudio.co.uk
 HOST-SUFFIX,live.com.au
+HOST-SUFFIX,visualstudio.co.uk
 HOST-SUFFIX,spoprod-a.akamaihd.net
 HOST-SUFFIX,skype-edf.akadns.net
 HOST-SUFFIX,microsoftstore.com.hk
