@@ -1,15 +1,8 @@
 # Spotify (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/spotify.yaml
-# Updated: 2026-12-24 05:58 UTC
+# Updated: 2026-12-25 06:26 UTC
 # Rules: 28 (skipped: 0)
 
-HOST,audio-ak-spotify-com.akamaized.net
-HOST,audio4-ak-spotify-com.akamaized.net
-HOST,cdn-spotify-experiments.conductrics.com
-HOST,heads-ak-spotify-com.akamaized.net
-HOST,heads4-ak-spotify-com.akamaized.net
-HOST,spotify.map.fastly.net
-HOST,spotify.map.fastlylb.net
 HOST-SUFFIX,byspotify.com
 HOST-SUFFIX,lifeatspotify.com
 HOST-SUFFIX,pscdn.co
@@ -17,6 +10,7 @@ HOST-SUFFIX,scdn.co
 HOST-SUFFIX,spoti.fi
 HOST-SUFFIX,spotify-everywhere.com
 HOST-SUFFIX,spotify.com
+HOST-SUFFIX,spotify.com.edgesuite.net
 HOST-SUFFIX,spotify.design
 HOST-SUFFIX,spotify.link
 HOST-SUFFIX,spotifycdn.com
@@ -27,7 +21,13 @@ HOST-SUFFIX,spotifyforbrands.com
 HOST-SUFFIX,spotifyforvendors.com
 HOST-SUFFIX,spotifyjobs.com
 HOST-SUFFIX,tospotify.com
-HOST-SUFFIX,spotify.com.edgesuite.net
 HOST,adeventtracker.spotify.com
 HOST,adstudio-assets.scdn.co
+HOST,audio-ak-spotify-com.akamaized.net
+HOST,audio4-ak-spotify-com.akamaized.net
 HOST,bloodhound.spotify.com
+HOST,cdn-spotify-experiments.conductrics.com
+HOST,heads-ak-spotify-com.akamaized.net
+HOST,heads4-ak-spotify-com.akamaized.net
+HOST,spotify.map.fastly.net
+HOST,spotify.map.fastlylb.net

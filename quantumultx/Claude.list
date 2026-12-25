@@ -1,9 +1,8 @@
 # Claude (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/anthropic.yaml
-# Updated: 2026-12-24 05:58 UTC
+# Updated: 2026-12-25 06:26 UTC
 # Rules: 21 (skipped: 0)
 
-HOST,servd-anthropic-website.b-cdn.net
 HOST-SUFFIX,ant.dev
 HOST-SUFFIX,anthropic.com
 HOST-SUFFIX,anthropic.team
@@ -24,3 +23,4 @@ HOST-SUFFIX,claudestudio.com
 HOST-SUFFIX,claudeusercontent.com
 HOST,http-intake.logs.us5.datadoghq.com
 HOST,o1158394.ingest.us.sentry.io
+HOST,servd-anthropic-website.b-cdn.net

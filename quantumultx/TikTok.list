@@ -1,8 +1,9 @@
 # TikTok (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/tiktok.yaml
-# Updated: 2026-12-24 05:58 UTC
+# Updated: 2026-12-25 06:26 UTC
 # Rules: 40 (skipped: 0)
 
+HOST-SUFFIX,analytics.tiktok.com
 HOST-SUFFIX,bytedapm.com
 HOST-SUFFIX,muscdn.com
 HOST-SUFFIX,musical.ly
@@ -11,7 +12,10 @@ HOST-SUFFIX,tiktok-minis.com
 HOST-SUFFIX,tiktok-row.net
 HOST-SUFFIX,tiktok.com
 HOST-SUFFIX,tiktokcdn-eu.com
+HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net
 HOST-SUFFIX,tiktokcdn-us.com
+HOST-SUFFIX,tiktokcdn.com.akamaized.net
+HOST-SUFFIX,tiktokcdn.com.edgesuite.net
 HOST-SUFFIX,tiktokcdn.com
 HOST-SUFFIX,tiktokd.net
 HOST-SUFFIX,tiktokd.org
@@ -21,6 +25,8 @@ HOST-SUFFIX,tiktokminis.us
 HOST-SUFFIX,tiktokrow-cdn.com
 HOST-SUFFIX,tiktokshop.com
 HOST-SUFFIX,tiktokstaticb.com
+HOST-SUFFIX,tiktokv.com.edgekey.net
+HOST-SUFFIX,tiktokv.com.edgesuite.net
 HOST-SUFFIX,tiktokv.com
 HOST-SUFFIX,tiktokv.eu
 HOST-SUFFIX,tiktokv.us
@@ -31,15 +37,9 @@ HOST-SUFFIX,ttcdn-us.com
 HOST-SUFFIX,ttlivecdn.com
 HOST-SUFFIX,ttoverseaus.net
 HOST-SUFFIX,ttwstatic.com
-HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net
-HOST-SUFFIX,tiktokcdn.com.akamaized.net
-HOST-SUFFIX,tiktokcdn.com.edgesuite.net
-HOST-SUFFIX,tiktokv.com.edgekey.net
-HOST-SUFFIX,tiktokv.com.edgesuite.net
-HOST,p16-tiktokcdn-com.akamaized.net
 HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
+HOST,p16-tiktokcdn-com.akamaized.net
 HOST,roovza-launches.appsflyersdk.com
 HOST,roovza.inapps.appsflyersdk.com
 HOST,roovza.launches.appsflyersdk.com
 HOST,roovza.skadsdk.appsflyersdk.com
-HOST-SUFFIX,analytics.tiktok.com
