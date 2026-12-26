@@ -1,6 +1,6 @@
 # Facebook (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/facebook.yaml
-# Updated: 2026-12-25 06:26 UTC
+# Updated: 2026-12-26 05:46 UTC
 # Rules: 397 (skipped: 0)
 
 HOST-SUFFIX,aboutfacebook.com

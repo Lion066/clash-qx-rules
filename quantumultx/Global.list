@@ -1,7 +1,7 @@
 # Global (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/geolocation-!cn.yaml
-# Updated: 2026-12-25 06:26 UTC
-# Rules: 26933 (skipped: 0)
+# Updated: 2026-12-26 05:46 UTC
+# Rules: 26934 (skipped: 0)
 
 HOST-SUFFIX,000webhost.com
 HOST-SUFFIX,01.org
@@ -24750,6 +24750,7 @@ HOST-SUFFIX,welcomix.com
 HOST-SUFFIX,weldberies.ru
 HOST-SUFFIX,weldberres.ru
 HOST-SUFFIX,weldberric.ru
+HOST-SUFFIX,welib.gl
 HOST-SUFFIX,wellberes.ru
 HOST-SUFFIX,wellberies.ru
 HOST-SUFFIX,wellfuckedwife.com

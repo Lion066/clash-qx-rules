@@ -1,6 +1,6 @@
 # Spotify (Quantumult X)
 # Source: MetaCubeX/meta-rules-dat (meta) -> geo/geosite/spotify.yaml
-# Updated: 2026-12-25 06:26 UTC
+# Updated: 2026-12-26 05:46 UTC
 # Rules: 28 (skipped: 0)
 
 HOST-SUFFIX,byspotify.com
